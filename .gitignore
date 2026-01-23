@@ -1,0 +1,24 @@
+# Конфигурационные файлы с паролями
+*.nginx.conf
+setup-hosting.sh
+install-now.sh
+DNS-INSTRUCTIONS.txt
+QUICK-START.txt
+README-HOSTING.md
+check-dns*.sh
+
+# Архив с исходными файлами
+archive/
+
+# Временные файлы
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
